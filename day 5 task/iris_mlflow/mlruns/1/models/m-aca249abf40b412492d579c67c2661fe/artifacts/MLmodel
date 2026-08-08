@@ -1,0 +1,23 @@
+artifact_path: file:C:/Users/rithi/Documents/GoML/Classical_ML/mlruns/1/models/m-aca249abf40b412492d579c67c2661fe/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.13.7
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.9.0
+    skops_trusted_types: null
+mlflow_version: 3.15.1
+model_id: m-aca249abf40b412492d579c67c2661fe
+model_size_bytes: 3566372
+model_uuid: m-aca249abf40b412492d579c67c2661fe
+prompts: null
+run_id: 29df58998d24405788fdfbe9cc21071a
+utc_time_created: '2026-08-08 14:43:15.895769'
